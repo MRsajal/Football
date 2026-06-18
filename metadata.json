@@ -1,0 +1,6 @@
+{
+  "name": "Football Lookalike Finder",
+  "description": "Take a photo or upload an image to find your professional football player lookalike, with styled trading cards, facial analysis, and rating attributes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
